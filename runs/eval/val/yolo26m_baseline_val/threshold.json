@@ -1,0 +1,16 @@
+{
+  "confidence": 0.35000000000000003,
+  "calibrated_on": "val",
+  "signature": {
+    "weights_sha256": "f0cb92fd268dabcaa6c7a054cb58a9cd57432006ada8f865b81dec8a455a084d",
+    "manifest_sha256": "2c211986ffbed7042cfcadf90454aa8444c6615e1265ae164167aa20b99d43b7",
+    "unit": "original_image",
+    "mode": "full",
+    "grid": null,
+    "overlap": null,
+    "imgsz": 1280,
+    "nms_iou": 0.5,
+    "candidate_confidence": 0.001,
+    "max_det": 1000
+  }
+}

@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.idea/
+.venv/
+datasets/
+runs/
+tmp/
+*.pt
+models/
+.pytest_cache/
+
+.vscode/
+# Archive the five completed experiments and their final weights.
+!runs/
+runs/*
+!runs/train/
+runs/train/*
+!runs/train/yolo26n_baseline/
+!runs/train/yolo26s_baseline/
+!runs/train/yolo26m_baseline/
+!runs/train/yolo26m_tiled/
+!runs/train/yolo26m_afss/
+!runs/train/*/weights/best.pt
+!runs/train/*/weights/last.pt
+!runs/eval/
+!runs/report/

@@ -1,0 +1,7 @@
+{
+  "wall_seconds": 577.8434737999996,
+  "completed_epochs": 50,
+  "user_stop_control": null,
+  "observed_peak_process_rss_gib": 6.284763336181641,
+  "includes": "training, validation, AFSS scoring when enabled, final evaluation and plots"
+}

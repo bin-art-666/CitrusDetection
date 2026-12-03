@@ -1,0 +1,7 @@
+﻿method,cls,precision,recall,f1,map50,map50_95,confidence,mode
+Baseline (YOLO26m 全图),Tree,0.8463,0.8421,0.8442,0.8828,0.4974,0.35000000000000003,full
+Baseline (YOLO26m 全图),Ground,0.8343,0.8125,0.8233,0.8653,0.4846,0.35000000000000003,full
+Baseline (YOLO26m 全图),All,0.8403,0.8273,0.8337,0.8741,0.491,0.35000000000000003,full
++A 3x3切片 (YOLO26m),Tree,0.8242,0.8178,0.821,0.8692,0.4822,0.38,sliding
++A 3x3切片 (YOLO26m),Ground,0.8401,0.7793,0.8086,0.8582,0.4742,0.38,sliding
++A 3x3切片 (YOLO26m),All,0.8322,0.7985,0.8148,0.8637,0.4782,0.38,sliding

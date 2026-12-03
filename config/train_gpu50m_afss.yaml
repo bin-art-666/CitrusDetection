@@ -1,0 +1,29 @@
+# 50-epoch AFSS profile for YOLO26m on the full-image dataset.
+#
+# AFSS (citrus/trainer.py) hard-requires, and rejects on violation:
+#   workers=0, nbs=batch, compile=False, fraction=1, rect=False, close_mosaic=0,
+#   and no cross-image augmentation (mosaic/mixup/cutmix/copy_paste all 0).
+# These come from config/train.yaml already, but are stated here explicitly so
+# the run is self-documenting and cannot drift if train.yaml changes.
+#
+# batch=4 is the measured optimum for YOLO26m at imgsz=1280 on the 16 GB card.
+# nbs is forced to equal batch so every real batch takes one optimizer step.
+epochs: 50
+patience: 25
+imgsz: 1280
+batch: 4
+nbs: 4
+device: 0
+workers: 0
+amp: true
+cache: ram
+save_period: 5
+cos_lr: true
+compile: false
+fraction: 1.0
+rect: false
+close_mosaic: 0
+mosaic: 0.0
+mixup: 0.0
+cutmix: 0.0
+copy_paste: 0.0

@@ -1,0 +1,24 @@
+{
+  "manifest_sha256": "2c211986ffbed7042cfcadf90454aa8444c6615e1265ae164167aa20b99d43b7",
+  "config": {
+    "warmup_epochs": 5,
+    "update_interval": 5,
+    "easy_threshold": 0.85,
+    "hard_threshold": 0.55,
+    "easy_fraction": 0.02,
+    "moderate_fraction": 0.4,
+    "easy_review_gap": 10,
+    "moderate_review_gap": 3,
+    "score_confidence": 0.25,
+    "score_iou": 0.5,
+    "seed": 42
+  },
+  "adaptations": [
+    "ceil sampling budgets; minimum one easy sample when nonempty",
+    "easy forced quota=max(1,floor(budget/2)); singleton exceeds paper's 50% cap",
+    "moderate forced coverage overrides 40% budget; gap follows equation 7",
+    "background-only images: P=R=1 iff no predictions, otherwise 0",
+    "nominal full-data nb for stock epoch LR schedule/progress; actual batches logged",
+    "single device/workers=0; nbs=batch; no cross-image augmentation"
+  ]
+}

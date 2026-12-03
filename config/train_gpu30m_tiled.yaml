@@ -1,0 +1,14 @@
+# Tiled training profile with reduced workers to avoid the CUDA DLL page-file
+# commit spike (WinError 1455) seen when 8 dataloader workers spawn at once.
+# Otherwise identical to train_gpu50m.yaml.
+epochs: 30
+patience: 15
+imgsz: 1280
+batch: 4
+nbs: 32
+device: 0
+workers: 4
+amp: true
+cache: ram
+save_period: 5
+cos_lr: true

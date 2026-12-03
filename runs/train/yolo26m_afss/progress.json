@@ -1,0 +1,16 @@
+{
+  "epoch": 50,
+  "target_epochs": 50,
+  "effective_stop_epoch": null,
+  "elapsed_seconds": 873.0050594000004,
+  "observed_peak_process_rss_gib": 5.6253814697265625,
+  "metrics": {
+    "metrics/precision(B)": 0.87678,
+    "metrics/recall(B)": 0.82497,
+    "metrics/mAP50(B)": 0.90312,
+    "metrics/mAP50-95(B)": 0.53531,
+    "val/box_loss": 1.41908,
+    "val/cls_loss": 0.67953,
+    "val/l1_loss": 0.00135
+  }
+}
